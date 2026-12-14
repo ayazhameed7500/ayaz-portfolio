@@ -31,7 +31,7 @@ export default function Nav() {
               {label}
             </a>
           ))}
-          <a className="btn btn-ghost nav-cta"  href="Ayaz_Hameed_CV (1).pdf" target="_blank" rel="noreferrer">
+          <a className="btn btn-ghost nav-cta" href={`/${profile.resume}`} target="_blank" rel="noreferrer">
             Résumé
           </a>
         </nav>

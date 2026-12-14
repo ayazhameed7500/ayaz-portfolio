@@ -26,7 +26,7 @@ export const profile = {
   linkedin: '',
   github: '',
 
-  resume: 'Ayaz.pdf',
+  resume: 'Ayaz_Hameed_CV.pdf',
 }
 
 export const stats = [
