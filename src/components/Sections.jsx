@@ -401,9 +401,10 @@ export function Contact() {
 
           {profile.resume && (
             <a
-              href={`/${profile.resume}`}
+              href="Ayaz_Hameed_CV (1).pdf"
               target="_blank"
               rel="noreferrer"
+              download="Ayaz_Hameed_CV (1).pdf"
             >
               Résumé (PDF) ↗
             </a>

@@ -161,32 +161,9 @@ export const projects = [
     ],
   },
 
-  {
-    name: 'Amazon Clone',
-    tag: 'JavaScript · Frontend Project',
-    link: null,
-    desc:
-      'A frontend e-commerce practice project created to strengthen JavaScript, HTML, CSS, layout, and interactive web development skills.',
-    stack: [
-      'HTML',
-      'CSS',
-      'JavaScript',
-    ],
-  },
+  
 
-  {
-    name: 'Todo List',
-    tag: 'JavaScript · Practice Project',
-    link: null,
-    desc:
-      'A JavaScript-based todo application created to practice DOM manipulation, event handling, user interaction, and application logic.',
-    stack: [
-      'HTML',
-      'CSS',
-      'JavaScript',
-    ],
-  },
-
+  
   {
     name: 'Rock Paper Scissors',
     tag: 'JavaScript · Mini Project',
